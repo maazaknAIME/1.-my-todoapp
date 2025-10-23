@@ -1,0 +1,57 @@
+# Project Rules
+
+This project uses AIME for development assistance with automatic state tracking.
+
+## Current Plan and TODOs
+
+### Plan
+## Plan for Simple Todo App
+
+### Approach:
+Create a minimal React todo application with Vite that allows users to add, complete, and delete todos. The app will use local state management and include basic styling for a clean interface.
+
+### TODOs:
+[ ] Set up React project with Vite
+[ ] Create package.json with dependencies
+[ ] Create HTML entry point
+[ ] Build main App component with todo functionality
+[ ] Add styling for clean UI
+[ ] Start development server
+
+### TODOs
+[ ] Set up React project with Vite
+[ ] Create package.json with dependencies
+[ ] Create HTML entry point
+[ ] Build main App component with todo functionality
+[ ] Add styling for clean UI
+[ ] Start development server
+
+# Lessons Learned
+
+## User Specified Lessons
+(No lessons documented yet)
+
+## AIME Learned  
+(No lessons documented yet)
+
+# Scratchpad
+
+## Current Task
+Creating a simple todo application
+
+## Progress
+[ ] Project setup
+[ ] Core functionality implementation
+[ ] Styling
+[ ] Server start
+
+## Notes
+- Using React with Vite for fast development
+- Keeping it minimal - add, complete, delete only
+- Using React hooks for state management
+- Clean, simple UI design
+
+## Next Steps
+- Create project files
+- Implement todo functionality
+- Start dev server
